@@ -1,38 +1,14 @@
 
-=Clone=
-To clone a remote file is to copy the remote contents to your local area.
-  lang=bash
-  git clone git@bitbucket.org:technicool/time-keeper.git
-
-You will now have a directory created with the code.
-
-=Process=
-We have 2 main branches
-*master* is the production branch and is deployed to production serverts. This is versioned.
-*test* is the test branch used for testing.
-For development we create branches that have the name of tickets.
-
 ==Developing==
 ===Create a ticket branch===
 Say your ticket is T41 then first you need to create the branch.
-  lang=bash
-  git checkout -b T41 test
-  git push origin T41
-
-You can see what branches you have by doing
-  lang=bash
-  git branch
+  git checkout -b T41 test   -b make the new branch 
+  git push origin T41         this will push up the new branch to github
 
 ===Code===
-Now you can code and test and do everything you need to do.
 
-===check in your code===
-To check in your code to your dev ticket use the following:
-  lang=bash
-  git status
-  git add *
-  git commit -m "T41: I did blah blah"
-  git push origin T41
-  
-===Merge your changes into Test branch===
-Create a merge request
+# check in your code
+  git status  //check what is being added (green) or not (red
+  git add *  // this adds all
+  git commit -m "T41: I did blah blah" //this commits what you have added with a message
+  git push origin T41 //this after you commit will push all your new code up
